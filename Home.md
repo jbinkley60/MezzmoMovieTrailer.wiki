@@ -101,5 +101,6 @@ Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20t
 
 Powered by TMDB
 
+![tmdb_logo](https://github.com/user-attachments/assets/9b840023-1135-44f2-9e83-44ec66a0bf7f)
 
-![tmdb](https://github.com/Conceiva/MovieTrailer/assets/63779136/1f65376d-2a70-4337-a0c7-a4899164b0a8)
+
