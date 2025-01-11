@@ -1,10 +1,11 @@
 ## Mezzmo Movie Trailers Channel 2  Overview
 
-Updated November 12, 2023
+Updated January 11, 2025
 
-[Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Trailer Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage local movie trailers.  
+[Mezzmo](http://www.conceiva.com/products/mezzmo/default.asp) is a powerful and flexible Windows based media server that lets you stream all your media to your devices and web browsers inside your home and [outside your](http://www.mezzmo.com/wiki/doku.php?id=streaming_outside_your_home) home. Install Mezzmo onto your PC or laptop and start streaming all your files in minutes! The Mezzmo Trailer Checker is a tool designed to work with Mezzmo and the [Mezzmo Kodi addon](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki) to enrich your viewing experience and make it much easier to manage local movie trailers.  
 
-![movie_trailer_channel](https://github.com/Conceiva/MovieTrailer/assets/63779136/7f819179-cd4e-4608-9b69-04e3cc875dc1)
+
+![movie_trailer_channel](https://github.com/user-attachments/assets/dc74310a-4edf-45c8-91e9-aca46da4af7a)
 
 
 The Mezzmo Movie Trailers Channel has two components, a client and a server application.  The client runs on a Windows PC with Python 3.x loaded and a drive mapping to the Mezzmo server where the downloaded trailer files are stored, along with the database.  The Mezzmo Movie Trailers Channel software runs as a standard [Mezzmo plugin channel](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) on your Mezzmo server.  The client software gets trailer listings from the [TMDB website](https://www.themoviedb.org/?language=en-US), downloads the new trailers, updates the database and will format the trailers into the proper format in the config file.  
@@ -33,20 +34,22 @@ When you run the Mezzmo Movie Trailers Channel, I've tried to balance what is wr
 
 Here's a sample output of the Mezzmo Movie Trailers Channel:
 
-![output1](https://github.com/Conceiva/MovieTrailer/assets/63779136/ac32fab4-f944-4af0-be6f-ef0d9406b427)
+
+![output1](https://github.com/user-attachments/assets/c97d02f2-245a-40d3-9d4c-bd3e47cbb779)
 
 
 Here's the more detailed logfile.txt logging:
 
 
-![output2](https://github.com/Conceiva/MovieTrailer/assets/63779136/37cbecf7-b7ba-4edc-ae5a-bbde3a0203d3)
+![output2](https://github.com/user-attachments/assets/57c502f8-0cdb-46dc-8ddb-462e20c962a0)
+
 
 
 Each time you run the Mezzmo Movie Trailers Channel with the trailers command, in addition to the screen output above, you will get a set of statistics for that run of the checker and for the day:
 
 <br>
 
-![output3](https://github.com/Conceiva/MovieTrailer/assets/63779136/e3877cf5-b511-45e8-85cd-6bb6108612c1)
+![output3](https://github.com/user-attachments/assets/0196b144-c853-4b8e-a236-db8e3ca80d56)
 
 
 <br>
@@ -54,9 +57,7 @@ Each time you run the Mezzmo Movie Trailers Channel with the trailers command, i
 Lastly, when you run the Mezzmo Movie Trailers Channel with the stats command, you can see a current sets of statistics from the trailer database.
 
 
-
-
-![stats1](https://github.com/Conceiva/MovieTrailer/assets/63779136/8b439fdf-6413-400d-9907-1bc877564d42)
+![stats1](https://github.com/user-attachments/assets/e64f4f13-6916-4a37-a4c3-af16c65558f7)
 
 
 
