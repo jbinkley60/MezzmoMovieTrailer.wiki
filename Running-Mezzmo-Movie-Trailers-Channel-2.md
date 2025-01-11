@@ -1,4 +1,4 @@
-Last updated October 24,2024
+Last updated January 11, 2025
 
 The Mezzmo Movie Trailers Channel client is totally command line driven.  Below are the current supported commands and what each one does, along with a suggested use process.
 
@@ -33,7 +33,7 @@ movie_trailers.exe trailers all <br>
 
 Most of the time you will simply use the "trailers all" command and the client will do the rest.  You will see [in the window](https://user-images.githubusercontent.com/63779136/282326524-ac32fab4-f944-4af0-be6f-ef0d9406b427.jpg) everything it is doing and you can view the logfile.txt file for [more details](https://user-images.githubusercontent.com/63779136/282326639-37cbecf7-b7ba-4edc-ae5a-bbde3a0203d3.jpg).  If you want to fully automate this, you can setup a Windows task schedule and have it run periodically.  If you do, I recommend once a day.   
 
-The client will handle removing old trailers automatically based upon your configuration [file setting](https://github.com/Conceiva/MovieTrailer/wiki/Configuration-Settings#client-configuration-file).  The CSV commands can be helpful to see what trails are in the database or to get a history of what has previously been downloaded by the client.  You should never really have to touch the server after installation.  The Mezzmo Movie Trailers channel server software reads the database each time a client browses the Mezzmo server.  
+The client will handle removing old trailers automatically based upon your configuration [file setting](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki/Configuration-Settings#client-configuration-file).  The CSV commands can be helpful to see what trails are in the database or to get a history of what has previously been downloaded by the client.  You should never really have to touch the server after installation.  The Mezzmo Movie Trailers channel server software reads the database each time a client browses the Mezzmo server.  
 
 A backup command is provided to make a backup of the database but if the database were to get corrupted or lost, the "trailers all" command would rebuild it.  You'd mainly lose the history information.  Note that the Mezzmo Movie Trailers Channel database is specific to this channel and is not associated with the larger Mezzmo or any other channel database.    
 
@@ -46,7 +46,9 @@ The Mezzmo Movie Trailers Channel 2 update is designed for full automation, like
 **Here is an example of a weekly scheduled task for the Python version.**
 
  
-![task1](https://github.com/Conceiva/MovieTrailer/assets/63779136/9d36ac64-43d0-4831-b6c8-27800df2afd2)
+![task1](https://github.com/user-attachments/assets/42b5b81f-e88f-4568-9314-d3a43d7476ca)
+
+
 
 <br>
 
@@ -73,7 +75,7 @@ The Mezzmo Movie Trailers Channel 2 update is designed for full automation, like
 <br>
 
 
-If you run the scheduled task as a user task and you have a drive mapping in the [client configuration file](https://github.com/Conceiva/MovieTrailer/wiki/Configuration-Settings) for the local trailer path you will need to change from a drive letter mapping to the UNC share name.  This is because Microsoft Windows doesn't carryover drive mappings to user level scheduled tasks. 
+If you run the scheduled task as a user task and you have a drive mapping in the [client configuration file](https://github.com/jbinkley60/MezzmoMovieTrailer/wiki/Configuration-Settings) for the local trailer path you will need to change from a drive letter mapping to the UNC share name.  This is because Microsoft Windows doesn't carryover drive mappings to user level scheduled tasks. 
 
 For my example drive mapping:
 
