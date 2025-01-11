@@ -2,7 +2,6 @@
 
 ## A new client / server version of the Mezzmo Movie Trailers Channel
 
-**This Wiki page is still under construction.  Please check back often for the latest updates**
 
 ### Overview
 
@@ -20,7 +19,7 @@ This new version of the Mezzmo Movie Trailers channel, like the original version
 [Top Rated](https://www.themoviedb.org/movie/top-rated) <br>
 
 
-You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo Movie Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/Conceiva/MezzmoKodiPlugin/wiki), you can even launch directly into playing a Mezzmo Movie Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option if the movie is in your library.     
+You might be wondering what makes this different than other trailer solutions ?  This is a server driven solution which provides an unparalleled level of automation and doesn't requires touching each client to install and maintain software.  When accessing the Mezzmo Movie Trailers Channel via a Kodi client running the [Mezzmo Kodi Addon](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki), you can even launch directly into playing a Mezzmo Movie Trailers channel movie directly from the context menu.  The Mezzmo Kodi addon searches your Kodi database and presents a Play From Mezzmo option if the movie is in your library.     
 
 
 ***
@@ -72,7 +71,7 @@ Added producers and writers to trailer information - client and server <br>
 Added check for movie titles which have unprintable / stdout characters in Python <br>
 Added video as default value for category if improper setting value entered - server <br>
 Added setting to fetch up to 40 trailers per category per run vs. 20 previously - client <br>
-Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20to%20Upgrade.txt) for upgrade instructions <br>
+Read [How to Upgrade](https://github.com/jbinkley60/MezzmoMovieTrailer/blob/main/How%20to%20Upgrade.txt) for upgrade instructions <br>
 
 
 
@@ -102,5 +101,3 @@ Read [How to Upgrade](https://github.com/Conceiva/MovieTrailer/blob/main/How%20t
 Powered by TMDB
 
 ![tmdb_logo](https://github.com/user-attachments/assets/9b840023-1135-44f2-9e83-44ec66a0bf7f)
-
-
