@@ -1,4 +1,4 @@
-Last updated November 30, 2023
+Last updated January 11, 2025
 
 <br>
 
@@ -7,7 +7,7 @@ The Mezzmo Movie Trailers Channel has separate configuration options for the cli
 
 ### Client Configuration File
 
-The client comes with a [sample configuration file](https://github.com/Conceiva/MovieTrailer/blob/main/client/config.txt).  Before using, you will need to review the file and modify for your environment.   
+The client comes with a [sample configuration file](https://github.com/jbinkley60/MezzmoMovieTrailer/blob/main/client/config.txt).  Before using, you will need to review the file and modify for your environment.   
 
 <br>
 
@@ -15,10 +15,10 @@ The client comes with a [sample configuration file](https://github.com/Conceiva/
 | Setting Option        |                         Definition and proper usage                                        |
 |-----------------------|--------------------------------------------------------------------------------------------|
 | u:\mezzmo_channels\   | This is the local path from the client PC running the Mezzmo Movie Trailers Channel client |
-|                       | to your trailer folder where trailers and the database will be stored  **(see note 1)**    |                                                   
+|                       | to your trailer folder where trailers and the database will be stored  **(see note 1)**    |
 | e:\mezzmo_channels\   | This is the trailer and database storage location from your Mezzmo server so it can find   |
 |                       | them.  It is highly recommended that this is on a local Mezzmo server drive **(see note 1)**   |
-| 50                    | Number of movie trailers to keep by type (0-50 recommended, 100 Max) 0 is unlimited        |                                               
+| 50                    | Number of movie trailers to keep by type (0-50 recommended, 100 Max) 0 is unlimited        |
 | 1080			| Maximum resolution (1080, 720 or 480) of local trailers to be fetched                      |
 | logfile.txt		| Location of detailed logfile                                                               |
 | mp4                   | Output format.  mp4 or mkv.  mp4 is default.   **(see note 2)**                            |
@@ -39,8 +39,8 @@ After setting up and running the client, you will install the server folder onto
 
 <br>
 
+![settings2](https://github.com/user-attachments/assets/437a5dfa-8301-440a-9975-cf6219cc6499)
 
-![settings2](https://github.com/Conceiva/MovieTrailer/assets/63779136/bfd521d4-ba84-4d21-92cf-5237d4c06221)
 
 The server has a small number of settings. <br>
 
