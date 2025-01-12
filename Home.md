@@ -9,7 +9,7 @@
 
 The Mezzmo Movie Trailers Channel 2 is newer version of the original server based Mezzmo Move Trailers Channel plugin.  This new version is database driven, is much faster, provides for local high quality trailer downloads and many other unique features.  The client can run in a scheduled batch mode, to download new trailers and update the trailer database,  making this totally hands free.   
 
-[Mezzmo channels](http://www.mezzmo.com/wiki/doku.php?id=adding_channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
+[Mezzmo channels](https://github.com/jbinkley60/MezzmoKodiPlugin/wiki/Mezzmo-Server-User-Guide#adding-online-channels) are server side solutions which can provide extended functionality to all Mezzmo clients without adding any software or making any changes to the clients.  These include Kodi, Roku, Android and other Mezzmo clients.  
 
 This new version of the Mezzmo Movie Trailers channel, like the original version, is powered by [The Movie Database](https://www.themoviedb.org) (TMDB).  It will download, via the client, high quality trailers for the 4 major TMDB movie categories:
 
